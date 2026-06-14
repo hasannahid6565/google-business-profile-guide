@@ -30,12 +30,48 @@ Helping local businesses improve their visibility on Google Search and Google Ma
 - Local Citation Resources
 - Content Planning Templates
 
-## Connect
+## 🌐 Connect with Me
 
-- Fiverr: Local SEO & Google Business Profile Services
-- LinkedIn: Md Nahid Hasan
-- Blogger: Local SEO Articles
+**Md Nahid Hasan**
+**Local Growth Specialist**
+
+💼 **Fiverr**
+https://www.fiverr.com/nahidhasan585
+
+🔗 **LinkedIn**
+https://www.linkedin.com/in/nahid-hasan-md/
+
+📝 **Blogger**
+https://mdnahidhasanseo.blogspot.com
+
+📍 **Google Business Profile**
+https://share.google/VRG8BQSkV3kj8MUJ7
+
+📘 **Facebook**
+https://www.facebook.com/mdnahidhasan.net
+
+📸 **Instagram**
+https://www.instagram.com/seomdnahidhasan/
+
+📌 **Pinterest**
+https://www.pinterest.com/hasannahid65/
+
+𝕏 **X (Twitter)**
+https://x.com/HasanNahid76085
+
+🎨 **Behance**
+https://www.behance.net/nahidhasan245
+
+🐙 **GitHub**
+https://github.com/hasannahid6565
 
 ---
+
+### About Me
+
+I'm **Md Nahid Hasan**, a **Local Growth Specialist** helping businesses improve their visibility on **Google Search** and **Google Maps** through Google Business Profile optimization, Local SEO, Google Maps strategies, keyword research, and practical, data-driven growth solutions.
+
+**Helping local businesses get found, earn trust, and generate more qualified leads.**
+
 
 © 2026 Md Nahid Hasan | Local Growth Specialist
